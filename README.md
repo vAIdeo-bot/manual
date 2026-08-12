@@ -18,14 +18,19 @@ Every file you make carries a signed **C2PA content credential** and an invisibl
 
 | Tab | What it does | Guide |
 |---|---|---|
-| 🖼️ **Image** | Text-to-image + instruction editing (Mage-Flow, Flux, Qwen-Image, Z-Image) | [image.md](image.md) |
+| 🖼️ **Image** | Text-to-image + instruction editing (Mage-Flow, Flux, Qwen-Image, Z-Image, HiDream) | [image.md](image.md) |
 | 🎵 **Music** | Text-to-music with tags, caption & lyrics (ACE-Step) | [music.md](music.md) |
-| 🎬 **Video** | Text-to-video, image-to-video, restyle & lipsync (Wan, Mochi) | [video.md](video.md) |
+| 🎬 **Video** | Text-to-video, image-to-video, restyle & lipsync (Wan, Mochi, EchoMimic) | [video.md](video.md) |
 | 🎤 **Voice** | Text-to-speech, voice cloning, conversion, transcription | [voice.md](voice.md) |
+| ☁️ **Cloud** | Optional hosted AI providers — local-first, fully offline without it | [cloud.md](cloud.md) |
 | ✂️ **Edit** | Trim, effects, speed/pitch, chord detection, MIDI export | [edit.md](edit.md) |
 | 🎚️ **Mix** | Multi-channel mixer with per-channel & master effects | [mix.md](mix.md) |
+| 🎞️ **Timeline** | Non-linear editor: tracks, transitions, captions, generate-into-timeline | [timeline.md](timeline.md) |
 | ▶️ **Play** | Player with waveform, timed lyrics & karaoke | [play.md](play.md) |
+| 📤 **Publish** | Export + publish to YouTube / Bluesky / Lysn.fm / Mastodon / RSS, and Go Live | [publish.md](publish.md) |
 | ⚙️ **Settings** | Provenance, creator identity, licenses, shortcuts | [settings.md](settings.md) |
+
+**Story workflow:** [**Script & Director**](director.md) — turn a screenplay into a shot list and let the on-device Creative Director plan the generation.
 
 **Writing better prompts:** [**Writing Prompts for vAIdeo.bot**](writing-prompts.md) — image, video, and music prompting, plus the per-model steps/CFG recipes.
 
