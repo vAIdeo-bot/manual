@@ -10,9 +10,9 @@ Once your script is parsed, the coverage engine breaks each scene into a **shot 
 
 ## Advanced
 
-### The Creative Director
+### How the shot planning works
 
-The **Creative Director** is an on-device planning assistant (a local language model — nothing leaves your machine). Give it your script or an idea and it plans the coverage, fills in prompts, and drives generation across the shot list, acting as the spine that connects your story to the footage the app renders.
+The coverage decomposition is **deterministic** — a rule‑based engine (not a black‑box model) turns each scene into a consistent, predictable shot list, so the same script always yields the same coverage. The one on‑device language model in the app is the **✨ Prompt Assist**, which sharpens the individual shot prompts for the target image/video model. Everything stays on your machine.
 
 ### Multispeaker Narration
 

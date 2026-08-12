@@ -10,7 +10,7 @@ Export your timeline or clip to a standard **MP4 (H.264)** that plays everywhere
 
 ### Publishing to Platforms
 
-Connect an account and post your finished video or audio in one click. Supported destinations include **YouTube**, **Bluesky**, **Lysn.fm**, **Mastodon**, and **RSS** feeds, plus **Steam Workshop**. Where a platform allows a simple sign-in you get one-click posting; otherwise you paste an API key and the app links you straight to the page to get one.
+Connect an account and post your finished video or audio in one click. Supported destinations are **YouTube**, **Bluesky**, and **RSS** feeds, plus **Steam Workshop** — more of the open social web is on the way. Where a platform allows a simple sign-in you get one-click posting; otherwise you paste an API key and the app links you straight to the page to get one. (Exporting and its content credentials are always available, independent of the publishing destinations.)
 
 ## Advanced
 

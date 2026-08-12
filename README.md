@@ -27,7 +27,7 @@ Every file you make carries a signed **C2PA content credential** and an invisibl
 | 🎚️ **Mix** | Multi-channel mixer with per-channel & master effects | [mix.md](mix.md) |
 | 🎞️ **Timeline** | Non-linear editor: tracks, transitions, captions, generate-into-timeline | [timeline.md](timeline.md) |
 | ▶️ **Play** | Player with waveform, timed lyrics & karaoke | [play.md](play.md) |
-| 📤 **Publish** | Export + publish to YouTube / Bluesky / Lysn.fm / Mastodon / RSS, and Go Live | [publish.md](publish.md) |
+| 📤 **Publish** | Export + publish to YouTube / Bluesky / RSS, and Go Live | [publish.md](publish.md) |
 | ⚙️ **Settings** | Provenance, creator identity, licenses, shortcuts | [settings.md](settings.md) |
 
 **Story workflow:** [**Script & Director**](director.md) — turn a screenplay into a shot list and let the on-device Creative Director plan the generation.
