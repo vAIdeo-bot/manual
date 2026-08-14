@@ -1,4 +1,3 @@
-
 ## Simple
 
 ### What is the Music Tab?
@@ -10,6 +9,8 @@ This is where you make music. Describe what you want to hear in plain English, a
 Tags are comma-separated words that tell the AI what kind of music to make: genre, instruments, mood, style. Put the genre first. Example: `pop, electric guitar, upbeat, female vocals`.
 
 Caption is an optional paragraph describing the full sonic picture: production style, energy, instruments, and how the song should feel. The more detail you give, the closer the result will be to what you imagine.
+
+Not sure how to phrase the tags? Type a rough idea and tap **✨ Enhance** below the fields. The built-in on-device assistant expands it into well-formed music tags, a caption, and even lyric structure — tuned specifically for the music model, all on your machine.
 
 ### Adding Lyrics
 
@@ -32,6 +33,12 @@ Click Generate to start. The first time is slow because the AI model needs to lo
 ### Style Transfer
 
 Switch to Style Transfer mode when you have an existing song and want to create something new inspired by it. Load a reference track, describe the style you want, and adjust the Strength slider. Low strength keeps more of the original feel; high strength gives the AI more creative freedom.
+
+### Extend and Repaint
+
+**Extend** grows an existing clip. Switch to the Extend tab, drop in a song, choose how many seconds to add before and after, and generate — the AI continues the track in the same style (add steer tags if you want to nudge where it goes). Extend runs on the ACE-Step Studio model; if you do not have it, vAIdeo.bot prompts you to download it from Settings → AI Models.
+
+**Repaint** regenerates just one region of a song while leaving the rest untouched — perfect for fixing a bad bar or reworking a single section. Open a track in the **Edit** tab, select the region on the waveform, describe what you want there, and repaint. A variance slider controls how far the new region may drift from the original.
 
 ### Tips
 
@@ -163,7 +170,7 @@ The right-click menu also offers Detect Chords and Export MIDI for any audio fil
 
 ### Backend: ACE-Step 1.5 {.featured}
 
-Music generation is powered by ACE-Step 1.5, an open-source model (Apache 2.0 license) trained exclusively on licensed and public domain audio. The model runs locally on your GPU via ComfyUI. Two variants are available: HQ (streaming, requires more VRAM) and AIO (all-in-one, lower VRAM). vAIdeo.bot selects the appropriate variant based on your GPU's available memory.
+Music generation is powered by ACE-Step 1.5, an open-source model (Apache 2.0 license) trained exclusively on licensed and public domain audio. The model runs locally on your GPU via ComfyUI. The default is the **ACE-Step 1.5 Turbo (AIO)** all-in-one build — fast and light on VRAM. A quality picker also offers an **SFT Studio** build and, for cards with 20 GB or more, the optional **ACE-Step 1.5 XL High Quality** tier (install it from Settings → AI Models). The Extend and Repaint features use the Studio model regardless of the tier you pick.
 
 Generated audio is saved as lossless 16-bit WAV at 44.1 kHz — no lossy compression is applied. Audio is resampled to your device's native sample rate using a high-quality sinc interpolation filter for transparent playback.
 

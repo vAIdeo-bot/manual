@@ -1,4 +1,3 @@
-
 ## Simple
 
 ### What is the Image Tab?
@@ -13,6 +12,8 @@ Working example: `a red fox curled asleep on a mossy log, soft morning light, sh
 
 The Style buttons (Photorealistic, Anime, Oil Painting, 3D Render, and more) append a tested suffix to your prompt so you do not have to remember the magic words. Pick one to steer the whole look in a single click.
 
+Stuck for words? Type a rough idea and tap the **✨ Enhance** button under the prompt box. vAIdeo.bot's built-in on-device assistant rewrites it into a fuller, more descriptive prompt tuned to the image model you have selected — no cloud call, nothing uploaded. In Edit mode the same button reads "Sharpen edit" and tightens your change instruction instead.
+
 ### The Negative Prompt
 
 The Negative Prompt field lists things you do NOT want (extra fingers, watermark, blurry). It works on most models — but not all. The fast "Turbo" and "schnell" models run with guidance turned off, which means they ignore the negative prompt entirely. vAIdeo.bot clears the field automatically for the models where it does nothing, so if the negative box empties itself when you pick a model, that is expected. See the Advanced section for the full explanation.
@@ -21,11 +22,14 @@ The Negative Prompt field lists things you do NOT want (extra fingers, watermark
 
 Different models trade speed, quality, and VRAM. You install them from Settings → AI Models; only the ones your GPU can run are selectable. In rough order of what to reach for:
 
-- **Mage-Flow Turbo** — fast (4 steps), excellent quality, runs on a 16 GB card. A great everyday default.
+- **Mage-Flow Turbo** — fast (4 steps), excellent quality, runs on a 16 GB card. A great everyday default. Its **Base** sibling is slower (30 steps) but takes a negative prompt and higher guidance for more literal control.
 - **Z-Image Turbo** — very fast (8 steps), light on VRAM (12 GB).
-- **Flux schnell** — fast, clean, reliable.
-- **Qwen-Image** — best when you need readable text inside the image (signs, posters). Heavier.
-- **Mage-Flow Base** — slower (30 steps) but takes a negative prompt and higher guidance for more literal control.
+- **Flux schnell** — fast, clean, reliable (Apache-2.0).
+- **Qwen-Image** — best when you need readable text inside the image (signs, posters). Heavier. A **Layered** variant produces transparent-layer output, and an **Edit** variant powers instruction editing (see Create vs Edit).
+- **HiDream-O1** — optional high-fidelity family for maximum detail. Install it from AI Models if your card has room.
+- **AuraFlow** — supported as a bring-your-own checkpoint.
+
+You can also bring your own **SDXL**, **SD 1.5**, or Pony checkpoints — drop them in, or browse and download community models straight from the built-in **CivitAI** browser (safetensors only; the loader refuses pickle formats).
 
 When you pick a model, vAIdeo.bot automatically sets the right steps, guidance (CFG), and sampler for it. You can adjust afterward, but the defaults are chosen to produce a good image on the first try.
 
@@ -69,6 +73,9 @@ When you select a checkpoint, vAIdeo.bot applies its recipe automatically. These
 - **Flux schnell** — 4 steps, CFG 1.0, simple. Apache-2.0. The negative prompt is cleared automatically (it has no effect at CFG 1.0). Only the schnell variant is offered; Flux-dev is filtered out on license grounds.
 - **Qwen-Image 2512** — 50 steps, CFG 4.0, simple. Best for legible in-image text. If you separately install the lightx2v Lightning LoRA, drop to 8 steps / CFG 1.0 by hand (the panel does not auto-detect the LoRA).
 - **Z-Image Turbo** — 8 steps, CFG 1.0, simple, on a 12 GB card. Apache-2.0. The real trained recipe (res_multistep sampler, ModelSamplingAuraFlow shift) is baked into the workflow template and is non-tunable; the panel values just reflect what runs. The negative branch is zeroed out in the template, so the negative prompt is cleared automatically.
+- **HiDream-O1** — optional high-fidelity family (MIT). Runs comfortably from ~12 GB. Its full trained recipe ships in the workflow template; pick it and generate — no manual tuning needed.
+- **Qwen-Image Layered** — a Qwen-Image variant that emits transparent-layer output, on the 16 GB tier. Uses the Qwen-Image recipe.
+- **Bring-your-own (SDXL, SD 1.5, AuraFlow, Pony)** — recognized when you supply the checkpoint. These honor the standard steps/CFG/sampler controls; SDXL and SD 1.5 use the classic 20–30 step, CFG 6–8 range. Download them through the CivitAI browser or drop your own files in.
 
 Base default before any model is picked: 20 steps, CFG 7.0, euler, normal, denoise 1.0.
 
@@ -103,4 +110,4 @@ Each model has a VRAM floor recorded in the manifest, and the picker greys out a
 
 ### Backend and Licensing
 
-Image generation runs on ComfyUI locally. The offered models are chosen to be clean for commercial use: Flux schnell (Apache-2.0), Z-Image Turbo (Apache-2.0), Mage-Flow (MIT, with an Apache-2.0 Qwen3-VL text encoder), and Qwen-Image. Every output receives a metadata sidecar and a C2PA content credential recording the model, parameters, and your creator identity. SDXL, Pony, and SD 1.5 are recognized but kept out of the default picker as bring-your-own, and HiDream-O1 is deferred until its node wrapper is vetted.
+Image generation runs on ComfyUI locally. The curated models are chosen to be clean for commercial use: Flux schnell (Apache-2.0), Z-Image Turbo (Apache-2.0), Mage-Flow (MIT, with an Apache-2.0 Qwen3-VL text encoder), Qwen-Image (including the Edit and Layered variants), and HiDream-O1 (MIT, optional). Every output receives a metadata sidecar and a C2PA content credential recording the model, parameters, and your creator identity. SDXL, Pony, SD 1.5, and AuraFlow are supported as bring-your-own families — supply your own checkpoint or download one from the built-in CivitAI browser — and are kept out of the curated default list.

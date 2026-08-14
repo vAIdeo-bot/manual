@@ -26,6 +26,8 @@ Every file you make carries a signed **C2PA content credential** and an invisibl
 | ✂️ **Edit** | Trim, effects, speed/pitch, chord detection, MIDI export | [edit.md](edit.md) |
 | 🎚️ **Mix** | Multi-channel mixer with per-channel & master effects | [mix.md](mix.md) |
 | 🎞️ **Timeline** | Non-linear editor: tracks, transitions, captions, generate-into-timeline | [timeline.md](timeline.md) |
+| 💬 **Captions** | Transcribe speech (Whisper) → edit cues → style → .srt/.vtt/.txt subtitles | [captions.md](captions.md) |
+| 🔤 **Titles** | Freeform title designer — text/image/shape layers, fonts, effects, motion (burned into export) | [titles.md](titles.md) |
 | ▶️ **Play** | Player with waveform, timed lyrics & karaoke | [play.md](play.md) |
 | 📤 **Publish** | Export + publish to YouTube / Bluesky / RSS, and Go Live | [publish.md](publish.md) |
 | ⚙️ **Settings** | Provenance, creator identity, licenses, shortcuts | [settings.md](settings.md) |

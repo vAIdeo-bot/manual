@@ -1,4 +1,3 @@
-
 ## Simple
 
 ### What is the Voice Tab?
@@ -8,6 +7,12 @@ The Voice tab is your complete voice toolkit. You can make a computer voice say 
 ### Text to Speech
 
 The simplest mode. Pick a speaker from the list (Aiden, Serena, Dylan, and others), type what you want them to say, and click Generate. The result sounds like natural speech, not a robotic voice. Great for narration, podcasts, or adding spoken intros to your music.
+
+Want it to sound happy, sad, whispered, or fired-up? Use the **emotion picker**: choose one of 40 emotions and speaking styles, then dial the depth from 1 (subtle) to 5 (extreme). vAIdeo.bot writes the matching delivery instruction for you. You can also type your own guidance into the Style Instruction box, and there is a ✨ Enhance button to expand a rough line into a fuller script.
+
+### Multi-Speaker Script → Narration
+
+Making an audiobook, a dialogue scene, or a multi-voice explainer? Switch to **Multi-Speaker Script** mode. Paste a script written as `Name: line`, and vAIdeo.bot splits it into lines and casts a built-in speaker for each character automatically. Tune it however you like — recast any character's voice, set a per-line emotion and depth, and re-render just one line if it needs another take. When it sounds right, the whole set assembles into a single narration track (watermarked and C2PA-signed once) and lands in your Library. It is the fastest way to turn a written scene into finished spoken audio without generating and stitching every line by hand.
 
 ### Custom Voice
 
@@ -63,7 +68,9 @@ Generate natural speech from text using Qwen3-TTS.
 
 Speaker: 9 built-in voices (Aiden, Dylan, Eric, Ono_Anna, Ryan, Serena, Sohee, Uncle_Fu, Vivian). Each has distinct vocal characteristics.
 
-Style Instruction: Free text that guides tone, pace, and emotion. Examples: "speak slowly and warmly", "excited and energetic", "whispered, intimate". This field is optional but significantly affects output quality.
+Emotion & Depth: A structured shortcut for the Style Instruction. 40 emotions and speaking styles (Neutral, Happy, Cheerful, Excited, Calm, Soothing, Sad, and more) crossed with 5 intensity levels (Subtle → Extreme) — 200 presets in all. Picking an emotion and depth composes a delivery instruction like "Speak in a clearly cheerful, bright voice" and writes it into the Style Instruction field for you.
+
+Style Instruction: Free text that guides tone, pace, and emotion. Examples: "speak slowly and warmly", "excited and energetic", "whispered, intimate". This field is optional but significantly affects output quality. The emotion picker fills it in automatically, and you can edit the result by hand.
 
 Model Size: 0.6B (faster, lower VRAM) or 1.7B (higher quality, more VRAM). 1.7B recommended for final output; 0.6B for quick previews.
 

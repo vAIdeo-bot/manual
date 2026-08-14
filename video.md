@@ -1,4 +1,3 @@
-
 ## Simple
 
 ### What is the Video Tab?
@@ -38,7 +37,7 @@ Set the duration (a few seconds is normal), confirm the model, and click Generat
 
 ### Lipsync {.featured}
 
-Lipsync animates a face to match spoken or sung audio. Provide a portrait or a short clip plus an audio file, and the model syncs the mouth to the words. vAIdeo.bot uses Wan 2.1 InfiniteTalk for this — it is the path proven to run on current (Blackwell) GPUs. EchoMimic V3 appears in the list but is currently non-functional upstream; selecting it does nothing. Lipsync is heavy: give it a clean, front-facing source and clear audio for the best result.
+Lipsync animates a face to match spoken or sung audio. Provide a portrait or a short clip plus an audio file, and the model syncs the mouth to the words. vAIdeo.bot offers two lipsync engines: **Wan 2.1 InfiniteTalk** (installed with the base video models) and **EchoMimic V3** (a faster, optional engine you install from the AI Models tab in Settings). Both run on current (Blackwell) GPUs. Lipsync is heavy: give it a clean, front-facing source and clear audio for the best result.
 
 ## Advanced
 
@@ -49,7 +48,7 @@ The four modes each expose their own model list, gated by what is installed and 
 - **T2V**: Wan 2.2 (14B) two-stage, Wan 2.1 14B (fast) single-stage with lightx2v 4-step LoRA, Wan 2.2 (5B) unified, Wan 2.1 (1.3B) base, and Mochi.
 - **I2V**: Wan 2.2 (14B) two-stage, Wan 2.1 (14B 480p fp8) fallback, Wan 2.2 (5B) unified.
 - **V2V**: Wan 2.1 (a fast denoise path needing no extra model) and Wan 2.1 VACE (a purpose-built video-to-video module, higher quality, requires its own download).
-- **Lipsync**: Wan 2.1 InfiniteTalk (functional) and EchoMimic V3 (upstream-broken, kept visible only so its unsupported status is clear).
+- **Lipsync**: Wan 2.1 InfiniteTalk (installed with the base video models) and EchoMimic V3 (a faster engine you install from the AI Models tab in Settings).
 
 Auto-selection picks the best tier for your card; your manual override is saved per mode and wins on later launches.
 
