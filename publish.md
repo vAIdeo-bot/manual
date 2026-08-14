@@ -1,3 +1,4 @@
+
 ## Simple
 
 ### Export Your Finished Video {.featured}
@@ -21,11 +22,9 @@ Your publish history is kept between sessions, so you always have a record of wh
 
 ## Advanced
 
-### Go Live and Steam Workshop
+### Go Live
 
 **Go Live** streams your work out in real time over RTMP/RTMPS. Point it at any platform's ingest URL and vAIdeo.bot broadcasts with output tuned for reliable live delivery, so the stream stays smooth within the platform's limits.
-
-**Steam Workshop** integration lets you publish creations to the Workshop to share with other users, right from the app.
 
 ### Signed and Watermarked on Export
 
